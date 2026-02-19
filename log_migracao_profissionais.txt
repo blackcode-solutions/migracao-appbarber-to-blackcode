@@ -1,0 +1,9 @@
+[2026-02-18 21:37:29] 📌 Nenhum checkpoint encontrado, começando do início
+[2026-02-18 21:37:30] ✅ [0] NOVO     — Jefferson (apelido: Jefferson, ID: 37)
+[2026-02-18 21:37:30] Checkpoint salvo: índice 1
+[2026-02-18 21:37:31] ✅ [1] NOVO     — Jhonattan Cardoso Reis (apelido: Jhonattan, ID: 38)
+[2026-02-18 21:37:31] Checkpoint salvo: índice 2
+[2026-02-18 21:37:31] ✅ [2] NOVO     — Paulo Barber (apelido: Paulo, ID: 39)
+[2026-02-18 21:37:31] Checkpoint salvo: índice 3
+[2026-02-18 21:37:31] ✅ [3] NOVO     — tcharlison sotero (apelido: Tcharlison Sotero, ID: 40)
+[2026-02-18 21:37:31] Checkpoint salvo: índice 4

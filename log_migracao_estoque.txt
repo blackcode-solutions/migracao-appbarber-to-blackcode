@@ -1,0 +1,75 @@
+[2026-02-18 21:57:25] 📌 Nenhum checkpoint encontrado, começando do início
+[2026-02-18 21:57:25] 🗂️  Mapeamento: {'nome': 'Descrição', 'categoria': 'Categoria', 'fornecedor': 'Marca', 'quantidade': 'Qtde', 'preco_venda': 'Valor (R$ )', 'comissao': 'Comissão', 'preco_profissional': 'Valor Profissional'}
+[2026-02-18 21:57:26] ✅ [0] NOVO produto — Nikito Chocolate | R$ 3.0 | Qtde: 4.0 (ID 15)
+[2026-02-18 21:57:26] ✅ [1] NOVO produto — balm fox | R$ 40.0 | Qtde: 6.0 (ID 16)
+[2026-02-18 21:57:27]    💰 Repasse 13.0% (ID 3) → produto 16
+[2026-02-18 21:57:27]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:28] ✅ [2] NOVO produto — Biscoito futurinho chocolate | R$ 1.5 | Qtde: 10.0 (ID 17)
+[2026-02-18 21:57:28] ✅ [3] NOVO produto — Biscoito Futurinho Morango | R$ 2.0 | Qtde: 0.0 (ID 18)
+[2026-02-18 21:57:28] ✅ [4] NOVO produto — Cera Modeladora Uva | R$ 35.0 | Qtde: 6.0 (ID 19)
+[2026-02-18 21:57:29]    💰 Repasse 20.0% (ID 4) → produto 19
+[2026-02-18 21:57:29]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:30] ✅ [5] NOVO produto — Cheetos | R$ 2.5 | Qtde: 11.0 (ID 20)
+[2026-02-18 21:57:30] ✅ [6] NOVO produto — Chocolate Baton | R$ 2.0 | Qtde: 0.0 (ID 21)
+[2026-02-18 21:57:30] ✅ [7] NOVO produto — Coca Cola 350ml | R$ 6.0 | Qtde: 3.0 (ID 22)
+[2026-02-18 21:57:31] ✅ [8] NOVO produto — Coca zero 350 ml | R$ 6.0 | Qtde: 3.0 (ID 23)
+[2026-02-18 21:57:31] ✅ [9] NOVO produto — Coquinha de 220ml | R$ 4.0 | Qtde: 0.0 (ID 24)
+[2026-02-18 21:57:32] ✅ [10] NOVO produto — Creme Modelador Pistache | R$ 35.0 | Qtde: 3.0 (ID 25)
+[2026-02-18 21:57:32]    💰 Repasse 20.0% (ID 4) → produto 25
+[2026-02-18 21:57:32]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:33] ✅ [11] NOVO produto — Escova Cricket cabelo | R$ 40.0 | Qtde: 0.0 (ID 26)
+[2026-02-18 21:57:33]    💰 Repasse 12.0% (ID 5) → produto 26
+[2026-02-18 21:57:33]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:34] ✅ [12] NOVO produto — esponja | R$ 30.0 | Qtde: 3.0 (ID 27)
+[2026-02-18 21:57:34]    💰 Repasse 10.0% (ID 6) → produto 27
+[2026-02-18 21:57:34]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:35] ✅ [13] NOVO produto — Fandangos | R$ 2.5 | Qtde: 8.0 (ID 28)
+[2026-02-18 21:57:35] ✅ [14] NOVO produto — Fanta Laranja 350ml | R$ 6.0 | Qtde: 0.0 (ID 29)
+[2026-02-18 21:57:36] ✅ [15] NOVO produto — Fanta Uva 350ml | R$ 6.0 | Qtde: 0.0 (ID 30)
+[2026-02-18 21:57:36] ✅ [16] NOVO produto — Fantinha Uva 220ml | R$ 4.0 | Qtde: 2.0 (ID 31)
+[2026-02-18 21:57:36] ✅ [17] NOVO produto — Guaraná Antarctica 269ml | R$ 4.0 | Qtde: 0.0 (ID 32)
+[2026-02-18 21:57:37] ✅ [18] NOVO produto — Guaraná Antarctica 350ml | R$ 6.0 | Qtde: 4.0 (ID 33)
+[2026-02-18 21:57:37] ✅ [19] NOVO produto — Guaraná Jesus 350ml | R$ 6.0 | Qtde: 2.0 (ID 34)
+[2026-02-18 21:57:38] ✅ [20] NOVO produto — icekiss /extra forte preto | R$ 2.0 | Qtde: 1.0 (ID 35)
+[2026-02-18 21:57:38] ✅ [21] NOVO produto — Icekiss Menta | R$ 2.0 | Qtde: 3.0 (ID 36)
+[2026-02-18 21:57:39] ✅ [22] NOVO produto — Icekiss Morango | R$ 2.0 | Qtde: 1.0 (ID 37)
+[2026-02-18 21:57:39] ✅ [23] NOVO produto — Lâmina Wilkinson | R$ 22.0 | Qtde: 14.0 (ID 38)
+[2026-02-18 21:57:39] ✅ [24] NOVO produto — Minoxidil Kirkland | R$ 110.0 | Qtde: 1.0 (ID 39)
+[2026-02-18 21:57:40]    💰 Repasse 10.0% (ID 6) → produto 39
+[2026-02-18 21:57:40]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:40] ✅ [25] NOVO produto — Nikito Morango | R$ 3.0 | Qtde: 15.0 (ID 40)
+[2026-02-18 21:57:41] ✅ [26] NOVO produto — Oleo de barba 30ml | R$ 40.0 | Qtde: 4.0 (ID 41)
+[2026-02-18 21:57:41]    💰 Repasse 13.0% (ID 3) → produto 41
+[2026-02-18 21:57:41]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:42] ✅ [27] NOVO produto — PAÇOCA | R$ 1.0 | Qtde: 0.0 (ID 42)
+[2026-02-18 21:57:42] ✅ [28] NOVO produto — pipoca skilhos carne seca | R$ 2.5 | Qtde: 0.0 (ID 43)
+[2026-02-18 21:57:43] ✅ [29] NOVO produto — pomada caramelo | R$ 35.0 | Qtde: 3.0 (ID 44)
+[2026-02-18 21:57:43]    💰 Repasse 20.0% (ID 4) → produto 44
+[2026-02-18 21:57:43]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:44] ✅ [30] NOVO produto — Pomada em pó | R$ 40.0 | Qtde: 6.0 (ID 45)
+[2026-02-18 21:57:44]    💰 Repasse 13.05% (ID 7) → produto 45
+[2026-02-18 21:57:44]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:45] ✅ [31] NOVO produto — Pomada fox efeito seco cinza 80g | R$ 35.0 | Qtde: 0.0 (ID 46)
+[2026-02-18 21:57:45]    💰 Repasse 20.0% (ID 4) → produto 46
+[2026-02-18 21:57:45]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:46] ✅ [32] NOVO produto — Pomada fox premium | R$ 35.0 | Qtde: 6.0 (ID 47)
+[2026-02-18 21:57:46]    💰 Repasse 20.0% (ID 4) → produto 47
+[2026-02-18 21:57:46]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:47] ✅ [33] NOVO produto — Pomada Orange | R$ 35.0 | Qtde: 9.0 (ID 48)
+[2026-02-18 21:57:47]    💰 Repasse 20.0% (ID 4) → produto 48
+[2026-02-18 21:57:47]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:47] ✅ [34] NOVO produto — Pé de Moleque | R$ 1.0 | Qtde: 3.0 (ID 49)
+[2026-02-18 21:57:48] ✅ [35] NOVO produto — shampoo 4 em 1 fox | R$ 40.0 | Qtde: 4.0 (ID 50)
+[2026-02-18 21:57:48]    💰 Repasse 13.0% (ID 3) → produto 50
+[2026-02-18 21:57:48]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:49] ✅ [36] NOVO produto — skilho churrasco | R$ 2.5 | Qtde: 0.0 (ID 51)
+[2026-02-18 21:57:49] ✅ [37] NOVO produto — Skilhos Presunto | R$ 2.5 | Qtde: 0.0 (ID 52)
+[2026-02-18 21:57:50] ✅ [38] NOVO produto — Skilhos Queijo | R$ 2.5 | Qtde: 0.0 (ID 53)
+[2026-02-18 21:57:50] ✅ [39] NOVO produto — Suco de Caixinha Maracujá | R$ 3.0 | Qtde: 0.0 (ID 54)
+[2026-02-18 21:57:51] ✅ [40] NOVO produto — Suco de Caixinha Uva | R$ 3.0 | Qtde: 0.0 (ID 55)
+[2026-02-18 21:57:51] ✅ [41] NOVO produto — Suco de Goiaba | R$ 3.0 | Qtde: 6.0 (ID 56)
+[2026-02-18 21:57:51] ✅ [42] NOVO produto — teste | R$ 5.0 | Qtde: 3.0 (ID 57)
+[2026-02-18 21:57:52]    💰 Repasse 2.0% (ID 8) → produto 57
+[2026-02-18 21:57:52]    🔗 Vínculo produto ↔ repasse criado
+[2026-02-18 21:57:52] ✅ [43] NOVO produto — Todinho | R$ 3.0 | Qtde: 7.0 (ID 58)
+[2026-02-18 21:57:53] ✅ [44] NOVO produto — Torcida | R$ 2.5 | Qtde: 0.0 (ID 59)
